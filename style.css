@@ -1,0 +1,145 @@
+/* Stile generale per la Pasticceria Dolce Vita */
+
+/* Reset base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fff9f7;
+}
+
+/* Navigazione */
+.navbar {
+  background: #fbe3e8;
+  padding: 1rem;
+  border-bottom: 2px solid #e8c2c7;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+.navbar a {
+  text-decoration: none;
+  color: #a23139;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.navbar a.active,
+.navbar a:hover {
+  color: #e55b65;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(180deg, #fbe3e8 0%, #fdf6f8 100%);
+  padding: 4rem 2rem 6rem;
+  text-align: center;
+  position: relative;
+}
+.hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  color: #a23139;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Subpage header */
+.subpage-header {
+  background: linear-gradient(180deg, #fbe3e8 0%, #fdf6f8 100%);
+  padding: 3rem 1rem 2rem;
+  text-align: center;
+}
+.subpage-header .header-content h1 {
+  font-size: 2rem;
+  color: #a23139;
+}
+
+/* Main content */
+.content {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+.content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #a23139;
+  border-bottom: 2px solid #e8c2c7;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+.content p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Lists */
+.specialities,
+.services-list {
+  list-style: none;
+  margin-top: 1rem;
+}
+.specialities li {
+  background: #fdf6f8;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border-left: 4px solid #e8c2c7;
+  font-size: 1rem;
+}
+.services-list li {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f0d4d9;
+}
+.services-list h3 {
+  font-size: 1.3rem;
+  color: #a23139;
+  margin-bottom: 0.5rem;
+}
+.services-list p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  background: #fbe3e8;
+  padding: 1rem;
+  text-align: center;
+  border-top: 2px solid #e8c2c7;
+  color: #a23139;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p,
+  .content p {
+    font-size: 0.95rem;
+  }
+  .content h2 {
+    font-size: 1.5rem;
+  }
+}
